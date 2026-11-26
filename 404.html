@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="executive">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found — Brayan Ortiz</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script>
+    (function () {
+      var slug = window.location.pathname.replace(/^\/+|\/+$/g, "").toLowerCase();
+      var sectionRoutes = {
+        overview: "overview",
+        bba: "bba",
+        research: "research",
+        contact: "contact"
+      };
+      if (sectionRoutes[slug]) {
+        window.location.replace("/#" + sectionRoutes[slug]);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-wordmark" href="/">Brayan Ortiz</a>
+      <a class="nav-links-pill" href="/links/">/links</a>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <section class="editorial-card" style="max-width: 580px; margin: 2rem auto;">
+        <div class="mono-tag">404 · Route Not Found</div>
+        <h1 class="hero-title" style="font-size: 2.25rem; margin-top: 0.65rem;">This page could not be found.</h1>
+        <p class="hero-bio" style="margin-top: 0.85rem;">
+          The requested route does not exist or has moved during the 2026 site redesign.
+        </p>
+        <div class="hero-actions" style="margin-top: 1.5rem;">
+          <a class="btn btn-primary" href="/">Return to Overview</a>
+          <a class="btn btn-secondary" href="/#bba">Box Box Analytics</a>
+          <a class="btn btn-secondary" href="/links/">Mobile Bio Hub</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Brayan Ortiz · Decision Science &amp; Applied Statistics</div>
+    </div>
+  </footer>
+</body>
+</html>

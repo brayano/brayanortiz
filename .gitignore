@@ -1,0 +1,11 @@
+.idea/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+Actions.md
+scratch.txt
+SITE_SPEC.md
+assets/images/portrait-editorial.jpeg
+assets/images/informs-2025.jpeg
